@@ -118,7 +118,7 @@ col4.metric(
 )
 
 col5.metric(
-    "هیوا عومەر حەسەن",
+    "All Student",
     len(df)
 )
 
